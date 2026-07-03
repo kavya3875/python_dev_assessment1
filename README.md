@@ -1,5 +1,5 @@
 # Python Developer Assessment
-Python Developer Assessment
+
 Overview This project demonstrates foundational Python development skills including data structures, object-oriented programming, error handling, Git workflow, and API integration.
 
 .Technologies Used
